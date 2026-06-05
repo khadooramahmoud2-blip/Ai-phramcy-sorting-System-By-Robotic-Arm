@@ -1,0 +1,26 @@
+# ─────────────────────────────────────────────────────────────
+#  requirements-pi.txt – Raspberry Pi 4 runtime only
+#  (No heavy TF training stack needed on Pi)
+#
+#  Install:
+#      pip install -r requirements-pi.txt
+# ─────────────────────────────────────────────────────────────
+
+# ── TFLite runtime (lightweight, Pi-native) ───────────────────
+# Install separately – see README for the correct wheel URL.
+# tflite-runtime>=2.13            # installed via pip wheel below
+
+# ── Image processing ──────────────────────────────────────────
+opencv-python-headless>=4.8     # headless = no GUI dependencies
+numpy>=1.24,<2.0
+
+# ── Serial communication ──────────────────────────────────────
+pyserial>=3.5
+
+# ── Voice control ─────────────────────────────────────────────
+SpeechRecognition>=3.10
+pyttsx3>=2.90
+PyAudio>=0.2.13
+
+# ── Utilities ─────────────────────────────────────────────────
+Pillow>=10.0

@@ -1,0 +1,32 @@
+# ─────────────────────────────────────────────────────────────
+#  requirements.txt – Medicine Sorting Robot
+#
+#  PC / Laptop (training):
+#      pip install -r requirements.txt
+#
+#  Raspberry Pi 4 (inference only):
+#      pip install -r requirements-pi.txt   (see README)
+# ─────────────────────────────────────────────────────────────
+
+# ── Core ML (training – PC/Laptop) ───────────────────────────
+tensorflow>=2.13,<2.16          # includes tflite converter
+
+# ── Image processing ──────────────────────────────────────────
+opencv-python>=4.8
+numpy>=1.24,<2.0
+
+# ── Serial communication ──────────────────────────────────────
+pyserial>=3.5
+
+# ── Voice control ─────────────────────────────────────────────
+SpeechRecognition>=3.10
+pyttsx3>=2.90
+PyAudio>=0.2.13                 # microphone backend for SpeechRecognition
+
+# ── Jupyter (for serial_controller.ipynb) ─────────────────────
+notebook>=7.0
+ipykernel>=6.0
+
+# ── Utilities ─────────────────────────────────────────────────
+matplotlib>=3.7                 # training curves
+Pillow>=10.0                    # image loading helpers
